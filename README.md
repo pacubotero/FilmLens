@@ -1,16 +1,37 @@
-# React + Vite
+# 🎬 FilmLens  
+> Discover movies you'll actually love — without the endless scrolling.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+FilmLens is a modern movie discovery web app built with **React**, **Vite**, and **Appwrite**.  
+It lets users search for films, view posters and details from The Movie Database (TMDB) API,  
+and keeps track of popular searches using Appwrite’s serverless database.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo  
+🌐 **[Visit FilmLens on Netlify](https://pascual-movie-app.netlify.app/)**  
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🧠 Features
+- 🔍 **Smart Movie Search** — fetches movie data via the TMDB API.  
+- 📊 **Real-Time Analytics** — tracks how often each movie or search term appears using Appwrite’s database.  
+- ⚙️ **Modern Stack** — fast, modular, and easily extendable for new features.  
+- 🎨 **Responsive UI** — optimized for desktop and mobile using clean React components.  
+- ☁️ **Deployed on Netlify** — automated builds and continuous deployment straight from GitHub.  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧱 Tech Stack
+- **Frontend**: React + Vite + TailwindCSS
+- **Backend/Database**: Appwrite
+- **API**: The Movie Database (TMDB)
+- **Hosting**: Netlify
+
+---
+
+## ⚙️ How It Works
+1. The user searches for a movie.
+2. The app fetches data from the TMDB API.
+3. Results are displayed instantly.
+4. Each search triggers an **Appwrite database update** (adds or increments the search term count).
+5. The frontend re-renders seamlessly with the updated data.
